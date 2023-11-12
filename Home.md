@@ -1,5 +1,5 @@
 # SCADtools.Revit.UI.OptionsBar Namespace
 
 ## Classes
-[LabelCheckBox](LabelCheckBox_Class)<br>
+[LabelCheckBox](LabelCheckBox)<br>
 [LabelComboBox](LabelComboBox)
