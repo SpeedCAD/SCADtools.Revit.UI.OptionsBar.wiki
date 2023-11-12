@@ -1,4 +1,3 @@
-# LabelCheckBox Class
 ### Description
 Namespace: **SCADtools.Revit.UI.OptionsBar**
 
