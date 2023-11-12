@@ -2,4 +2,5 @@
 
 ## Classes
 [LabelCheckBox](LabelCheckBox)<br>
-[LabelComboBox](LabelComboBox)
+[LabelComboBox](LabelComboBox)<br>
+[LabelComboBoxImage](LabelComboBoxImage)
