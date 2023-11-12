@@ -1,7 +1,7 @@
-# SCADtools.Revit.UI.OptionsBar Namespace
-
-## LabelCheckBox Class
+# LabelCheckBox Class
 ### Description
+Namespace: **SCADtools.Revit.UI.OptionsBar**
+
 This class is used to add an element that combines a **Checkbox** with a **Label** to the options bar.
 
 ### Example
