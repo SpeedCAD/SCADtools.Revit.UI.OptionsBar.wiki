@@ -23,8 +23,8 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 ### Properties
 | | |
 |:-|:-|
-| **[Label](Label)** | The user-visible text on the Label. |
-| **[IsChecked](IsChecked)** | Gets or sets whether the CheckBox is checked. |
+| [Label](Label) | The user-visible text on the Label. |
+| [IsChecked](IsChecked) | Gets or sets whether the CheckBox is checked. |
 | **ToolTipTitle** | Gets or sets the description title that appears as a ToolTip for the item. |
 | **Description** | Gets or sets the description that appears as a ToolTip for the item. |
 | **LongDescription** | Gets or sets the long description that appears as a ToolTip for the item. |
