@@ -1,5 +1,3 @@
-## Label Property
-
 The user-visible text on the Label.
 
 ### Syntax
