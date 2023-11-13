@@ -28,6 +28,6 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 | [ToolTipTitle](ToolTipTitle) | Gets or sets the description title that appears as a ToolTip for the item. |
 | [Description](Description) | Gets or sets the description that appears as a ToolTip for the item. |
 | [LongDescription](LongDescription) | Gets or sets the long description that appears as a ToolTip for the item. |
-| [ToolTipImage](ToolTipImage) | Gets or sets the image that appears as a part of the extended ToolTip. |
+| [ExpandedImage](ExpandedImage) | Gets or sets the image to be displayed below the second-level content. |
 | [MarginLeft](MarginLeft) | Gets or sets the separation of the Control with some control that is to its left. |
 | **CheckBoxControl** | Represents a native [CheckBox](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.combobox?view=windowsdesktop-7.0) class. |
