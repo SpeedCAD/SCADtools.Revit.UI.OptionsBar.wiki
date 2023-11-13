@@ -1,5 +1,3 @@
-## ControlToolTip Class
-
 This class implements the standard tooltip.
 
 ### Example
