@@ -25,7 +25,7 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 |:-|:-|
 | [Label](Label) | The user-visible text on the Label. |
 | [IsChecked](IsChecked) | Gets or sets whether the CheckBox is checked. |
-| **ToolTipTitle** | Gets or sets the description title that appears as a ToolTip for the item. |
+| [ToolTipTitle](ToolTipTitle) | Gets or sets the description title that appears as a ToolTip for the item. |
 | **Description** | Gets or sets the description that appears as a ToolTip for the item. |
 | **LongDescription** | Gets or sets the long description that appears as a ToolTip for the item. |
 | **ToolTipImage** | Gets or sets the image that appears as a part of the extended ToolTip. |
