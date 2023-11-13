@@ -18,7 +18,7 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 ### Constructors
 | Name | Description |
 |:-|:-|
-| **LabelCheckBox()** | Initializes a new instance of the LabelCheckBox class. |
+| [LabelCheckBox()](LabelCheckBox) | Initializes a new instance of the LabelCheckBox class. |
 
 ### Properties
 | Name | Description |
