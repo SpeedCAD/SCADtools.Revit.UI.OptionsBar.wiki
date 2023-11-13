@@ -1,6 +1,6 @@
 ## ToolTipTitle Property
 
-Gets or sets the description title that appears as a ToolTip for the item.
+Gets or sets the title text for the tooltip.
 
 ### Syntax
 
