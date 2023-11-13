@@ -11,4 +11,4 @@ public string Label { get; set; }
 
 ### Remarks
 
-The label can be changed at run time.
+The label can be changed at run time. The default value is null.
