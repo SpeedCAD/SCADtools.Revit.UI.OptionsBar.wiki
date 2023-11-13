@@ -21,7 +21,7 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 | **LabelCheckBox()** | Initializes a new instance of the LabelCheckBox class. |
 
 ### Properties
-| | |
+| Name | Description |
 |:-|:-|
 | [Label](Label) | The user-visible text on the Label. |
 | [IsChecked](IsChecked) | Gets or sets whether the CheckBox is checked. |
