@@ -1,5 +1,3 @@
-## ExpandedContent Property
-
 Gets or sets the second-level content for the tooltip.
 
 ### Syntax
