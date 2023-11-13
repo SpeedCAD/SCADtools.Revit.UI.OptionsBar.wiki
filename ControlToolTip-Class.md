@@ -17,6 +17,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
         Content = "Launch/Close Rebar Shape Browser."
     }
 };
+button.ButtonControl.Click += ButtonControl_Click;
 ```
 
 ### Constructors
