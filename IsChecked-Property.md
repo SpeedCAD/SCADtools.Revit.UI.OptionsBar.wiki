@@ -1,5 +1,3 @@
-## IsChecked Property
-
 Gets or sets whether the CheckBox is checked.
 
 ### Syntax
