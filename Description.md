@@ -8,3 +8,7 @@ Gets or sets the description that appears as a ToolTip for the item.
 ```c#
 public string Description { get; set; }
 ```
+
+### Remarks
+
+The default value is null.
