@@ -7,6 +7,7 @@ The following example creates a [ControlToolTip](ControlToolTip-Class) within a 
 
 **C#**
 ```c#
+//initialize button
 SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 {
     Label = "...",
@@ -17,6 +18,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
         Content = "Launch/Close Rebar Shape Browser."
     }
 };
+//Create click event
 button.ButtonControl.Click += ButtonControl_Click;
 ```
 
