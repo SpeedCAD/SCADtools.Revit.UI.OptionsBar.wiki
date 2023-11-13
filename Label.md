@@ -1,6 +1,6 @@
 ## Label Property
 
-description
+The user-visible text on the Label.
 
 ### Syntax
 
@@ -10,3 +10,5 @@ public string Label { get; set; }
 ```
 
 ### Remarks
+
+The label can be changed at run time.
