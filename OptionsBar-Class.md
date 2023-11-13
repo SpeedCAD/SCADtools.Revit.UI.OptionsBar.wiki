@@ -25,5 +25,5 @@ OptionsBar optionsBar = new OptionsBar();
 | Name | Description |
 |:-|:-|
 | [Show(List<UIElement> elements, double left, Dock dock)](Show-Method-(elements-left-dock)) | Shows itself in the native Revit options bar. |
-| [Show(FrameworkElement content, double left, Dock dock)](Show-Method) | Shows itself in the native Revit options bar. |
+| [Show(FrameworkElement content, double left, Dock dock)](Show-Method-(content-left-dock)) | Shows itself in the native Revit options bar. |
 | [Hide](Hide-Method) | Makes the custom options bar invisible in Revit. |
