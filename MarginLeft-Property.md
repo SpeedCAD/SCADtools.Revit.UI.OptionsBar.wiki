@@ -1,5 +1,3 @@
-## MarginLeft Property
-
 Gets or sets the separation of the Control with some control that is to its left.
 
 ### Syntax
