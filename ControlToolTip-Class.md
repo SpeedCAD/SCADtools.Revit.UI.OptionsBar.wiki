@@ -11,7 +11,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 {
     Label = "...",
     MarginLeft = 6,
-    ControlToolTip = new SCADtools.Revit.UI.ControlToolTip()
+    ControlToolTip = new ControlToolTip()
     {
         Title = "Rebar Shape Browser",
         Content = "Launch/Close Rebar Shape Browser."
