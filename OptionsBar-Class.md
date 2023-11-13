@@ -20,3 +20,10 @@ OptionsBar optionsBar = new OptionsBar();
 | Name | Description |
 |:-|:-|
 | [IsEnabled](IsEnabled-Property) | Gets or sets the value that indicates whether this OptionsBar is enabled. |
+
+### Methhods
+| Name | Description |
+|:-|:-|
+| [Show(List<UIElement> elements, double left, Dock dock)](Show-Method) | Gets or sets the value that indicates whether this OptionsBar is enabled. |
+| [Show(FrameworkElement content, double left, Dock dock)](Show-Method) | Gets or sets the value that indicates whether this OptionsBar is enabled. |
+| [Hide](Hide-Method) | Gets or sets the value that indicates whether this OptionsBar is enabled. |
