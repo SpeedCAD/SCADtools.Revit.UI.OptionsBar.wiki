@@ -22,7 +22,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 ### Constructors
 | Name | Description |
 |:-|:-|
-| **ControlToolTip()** | Initializes a new instance of the ControlToolTip class. |
+| [ControlToolTip()](ControlToolTip) | Initializes a new instance of the ControlToolTip class. |
 
 ### Properties
 | Name | Description |
