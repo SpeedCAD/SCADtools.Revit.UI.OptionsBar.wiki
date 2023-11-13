@@ -2,6 +2,36 @@
 
 This class implements the standard tooltip.
 
+### Example
+The following example creates a LabelCheckBox.
+
+**C#**
+```c#
+SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
+{
+    Label = "...",
+    MarginLeft = 6,
+    ControlToolTip = new SCADtools.Revit.UI.ToolTip()
+    {
+        ToolTipTitle = "Rebar Shape Browser",
+        Description = "Launch/Close Rebar Shape Browser."
+    }
+};
+```
+
+### Constructors
+| Name | Description |
+|:-|:-|
+| **ControlToolTip()** | Initializes a new instance of the ControlToolTip class. |
+
+### Properties
+| Name | Description |
+|:-|:-|
+| [ToolTipTitle](ToolTipTitle) | Gets or sets the description title that appears as a ToolTip for the item. |
+| [Description](Description) | Gets or sets the description that appears as a ToolTip for the item. |
+| [ExpandedContent](ExpandedContent) | Gets or sets the second-level content for the tooltip. |
+| [ExpandedImage](ExpandedImage) | Gets or sets the image to be displayed below the second-level content. |
+
 ### Syntax
 
 **C#**
