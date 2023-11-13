@@ -1,3 +1,5 @@
+Namespace: **SCADtools.Revit.UI.OptionsBar**
+
 This class implements the standard tooltip.
 
 ### Example
