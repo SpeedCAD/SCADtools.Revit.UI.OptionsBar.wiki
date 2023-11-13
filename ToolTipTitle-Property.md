@@ -1,5 +1,3 @@
-## ToolTipTitle Property
-
 Gets or sets the title text for the tooltip.
 
 ### Syntax
