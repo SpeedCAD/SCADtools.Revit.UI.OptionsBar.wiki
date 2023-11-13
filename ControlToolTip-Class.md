@@ -26,7 +26,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 | Name | Description |
 |:-|:-|
 | [ToolTipTitle](ToolTipTitle-Property) | Gets or sets the description title that appears as a ToolTip for the item. |
-| [Description](Description-Property-Property) | Gets or sets the description that appears as a ToolTip for the item. |
+| [Description](Description-Property) | Gets or sets the description that appears as a ToolTip for the item. |
 | [ExpandedContent](ExpandedContent-Property) | Gets or sets the second-level content for the tooltip. |
 | [ExpandedImage](ExpandedImage-Property) | Gets or sets the image to be displayed below the second-level content. |
 
