@@ -4,7 +4,7 @@ Gets or sets the title text for the tooltip.
 
 **C#**
 ```c#
-public string ToolTipTitle { get; set; }
+public string Title { get; set; }
 ```
 
 ### Remarks
