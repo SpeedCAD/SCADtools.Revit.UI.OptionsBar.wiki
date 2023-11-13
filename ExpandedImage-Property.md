@@ -1,5 +1,3 @@
-## ExpandedImage Property
-
 Gets or sets the image to be displayed below the second-level content.
 
 ### Syntax
