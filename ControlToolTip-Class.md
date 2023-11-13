@@ -3,7 +3,7 @@ Namespace: **SCADtools.Revit.UI.OptionsBar**
 This class implements the standard tooltip.
 
 ### Example
-The following example creates a ControlToolTip within a Button.
+The following example creates a ControlToolTip within a [Button](Button-Class).
 
 **C#**
 ```c#
