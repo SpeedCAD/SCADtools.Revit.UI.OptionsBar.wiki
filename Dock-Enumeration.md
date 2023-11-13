@@ -1,0 +1,1 @@
+Describes the docking style of the custom options bar in relation to the native Revit options bar.
