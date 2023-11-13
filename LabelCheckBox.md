@@ -25,6 +25,6 @@ LabelCheckBox labelCheckBox = new LabelCheckBox()
 |:-|:-|
 | [Label](Label) | The user-visible text on the Label. |
 | [IsChecked](IsChecked) | Gets or sets whether the CheckBox is checked. |
-| ControlToolTip | This class implements the standard tooltip. |
+| [ControlToolTip](ControlToolTip) | This class implements the standard tooltip. |
 | [MarginLeft](MarginLeft) | Gets or sets the separation of the Control with some control that is to its left. |
 | **CheckBoxControl** | Represents a native [CheckBox](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.combobox?view=windowsdesktop-7.0) class. |
