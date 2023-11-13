@@ -21,5 +21,5 @@ Type: System Double<br>
 The separation with some control that is to its left.
 
 _dock_<br>
-Type: [SCADtools.Revit.UI Dock](Dock)<br>
+Type: [SCADtools.Revit.UI Dock](Dock Enumeration)<br>
 The docking style of the custom options bar in relation to the native Revit options bar, specified as either 'Single' or 'Combined'.
