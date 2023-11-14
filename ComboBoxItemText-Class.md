@@ -13,7 +13,7 @@ List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
     new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1a" },
     new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1b" }
 };
-LabelTextBox labelTextBox = new LabelTextBox()
+LabelComboBox labelComboBox = new LabelComboBox()
 {
     ShowLabel = false,
     ItemsText = comboBoxItemTexts
