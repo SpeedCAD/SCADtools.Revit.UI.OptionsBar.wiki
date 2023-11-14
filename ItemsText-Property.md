@@ -1,4 +1,4 @@
-Gets or sets a collection used to generate the content of the [LabelComboBox](LabelComboBox).
+Gets or sets a collection used to generate the content of the [LabelComboBox](LabelComboBox-class).
 
 Collection type is [ComboBoxItemText](ComboBoxItemText-class) class.
 
