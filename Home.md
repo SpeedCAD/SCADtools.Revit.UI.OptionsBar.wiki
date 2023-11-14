@@ -1,4 +1,4 @@
-# SCADtools.Revit.UI.OptionsBar Namespace
+# SCADtools.Revit.UI. Namespace
 
 ## Classes
 [OptionsBar](OptionsBar-Class)<br>
