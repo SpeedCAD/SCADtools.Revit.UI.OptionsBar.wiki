@@ -1,7 +1,7 @@
 ### Description
 Namespace: **SCADtools.Revit.UI**
 
-This class is used to add an element **Separator** to the options bar.
+This class is used to add an element **Separator** like line vertical to the options bar.
 
 ### Constructors
 | Name | Description |
