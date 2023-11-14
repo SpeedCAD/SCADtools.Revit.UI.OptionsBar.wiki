@@ -8,7 +8,7 @@ The following example creates a LabelComboBox.
 
 **C#**
 ```c#
-List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
+List<ComboBoxItemText> comboBoxItemsText = new List<ComboBoxItemText>()
 {
     new ComboBoxItemText() { ItemText = "8" },
     new ComboBoxItemText() { ItemText = "10" },
@@ -18,7 +18,7 @@ List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
 LabelComboBox labelComboBox = new LabelComboBox()
 {
     Label = "Diameter:",
-    ItemsText = comboBoxItemTexts,
+    ItemsText = comboBoxItemsText,
     MarginLeft = 10,
     ComboBoxWidth = 52,
     ControlToolTip = new ControlToolTip()
