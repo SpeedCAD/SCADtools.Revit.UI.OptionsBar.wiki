@@ -7,7 +7,7 @@ The following example creates a [ControlToolTip](ControlToolTip-Class) within a 
 
 **C#**
 ```c#
-//initialize button
+//Initialize button
 SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 {
     Label = "...",
