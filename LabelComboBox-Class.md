@@ -15,7 +15,6 @@ List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
     new ComboBoxItemText() { ItemText = "12" },
     new ComboBoxItemText() { ItemText = "16" }
 };
-//Initialize a LabelComboBox to display a list of diameters
 LabelComboBox labelComboBox = new LabelComboBox()
 {
     Label = "Diameter:",
