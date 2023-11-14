@@ -1,6 +1,6 @@
 Gets or sets a collection used to generate the content of the [LabelComboBox](LabelComboBox).
 
-Collection type is [ComboBoxItemText](ComboBoxItemText).
+Collection type is [ComboBoxItemText](ComboBoxItemText-class) class.
 
 ### Syntax
 
