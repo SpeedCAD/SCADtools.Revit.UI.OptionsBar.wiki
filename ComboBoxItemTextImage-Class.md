@@ -8,15 +8,26 @@ The following example creates a list of bar types and assigns it to the ItemText
 
 **C#**
 ```c#
-List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
+List<ComboBoxItemTextImage> comboBoxItemsTextImage = new List<ComboBoxItemTextImage>()
 {
-    new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1a" },
-    new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1b" }
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B1",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B1.png",
+                                               UriKind.Absolute)),
+           IsVisibleImageCollapsed = true },
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B2",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B2.png",
+                                               UriKind.Absolute)),
+           IsVisibleImageCollapsed = true },
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B3",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B3.png",
+                                               UriKind.Absolute)),
+           IsVisibleImageCollapsed = true }
 };
-LabelComboBox labelComboBox = new LabelComboBox()
+LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
 {
     ShowLabel = false,
-    ItemsText = comboBoxItemTexts
+    ItemsTextImage = comboBoxItemsTextImage,
+    ComboBoxWidth = 220,
 };
 ```
 
@@ -25,6 +36,8 @@ LabelComboBox labelComboBox = new LabelComboBox()
 |:-|:-|
 | **ItemTitle** | Gets or sets a title for the selected item to be displayed when the combobox is collapsed. |
 | **ItemText** | Gets or sets the text associated with the selected item, which will be displayed in the expanded list when the combobox is dropped down. |
+| **ItemImage** | Gets or sets the image associated with the selected item, which will be displayed in the expanded list when the combobox is dropped down. |
+| **IsVisibleImageCollapsed** | Gets or sets the value that indicates whether the image associated with the selected item will be displayed when the combobox is collapsed. |
 
 ### Remarks
 
