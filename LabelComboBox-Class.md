@@ -40,7 +40,7 @@ LabelComboBox labelComboBox = new LabelComboBox()
 | **ComboBoxControl** | Represents a native [ComboBox](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.combobox?view=windowsdesktop-7.0) class. |
 | [ComboBoxWidth](ComboBoxWidth-Property) | Gets or sets the width of the ComboBox. |
 | [ControlToolTip](ControlToolTip-Class) | This class implements the standard tooltip. |
-| [ItemsText](ItemsText-Property) | Gets or sets a collection used to generate the content of the [ComboBoxItemText](ComboBoxItemText). |
+| [ItemsText](ItemsText-Property) | Gets or sets a collection used to generate the content of the [LabelComboBox](LabelComboBox). |
 | [Label](Label-Property) | The user-visible text on the Label. |
 | [MarginLeft](MarginLeft-Property) | Gets or sets the separation of the Control with some control that is to its left. |
 | [ShowLabel](ShowLabel-Property) | Gets or sets the value indicating whether the label text is visible. |
