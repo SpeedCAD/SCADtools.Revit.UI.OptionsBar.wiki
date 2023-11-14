@@ -4,7 +4,7 @@ Namespace: **SCADtools.Revit.UI**
 This class represents an item within the [LabelComboBox](LabelComboBox) class and has two properties: ItemTitle and ItemText.
 
 ### Example
-The following example creates a list of bar types and assigns it to the ItemText property of the LabelComboBox object.
+The following example creates a list of bar types and assigns it to the ItemText property of the [LabelComboBox](LabelComboBox) object.
 
 **C#**
 ```c#
