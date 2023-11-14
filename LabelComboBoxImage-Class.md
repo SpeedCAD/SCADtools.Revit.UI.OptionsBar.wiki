@@ -15,7 +15,7 @@ List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
     new ComboBoxItemText() { ItemText = "12" },
     new ComboBoxItemText() { ItemText = "16" }
 };
-LabelComboBox labelComboBox = new LabelComboBox()
+LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
 {
     Label = "Diameter:",
     ItemsText = comboBoxItemTexts,
