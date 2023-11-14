@@ -24,4 +24,4 @@ LabelTextBox labelTextBox = new LabelTextBox()
 | Name | Description |
 |:-|:-|
 | ItemTitle | Gets or sets a title for the selected item to be displayed when the combobox is collapsed. |
-| ItemTitle | Gets or sets the text associated with the selected item, which will be displayed in the expanded list when the combobox is dropped down. |
+| ItemText | Gets or sets the text associated with the selected item, which will be displayed in the expanded list when the combobox is dropped down. |
