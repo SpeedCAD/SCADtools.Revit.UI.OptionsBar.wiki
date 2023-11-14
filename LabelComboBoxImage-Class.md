@@ -8,17 +8,22 @@ The following example creates a LabelComboBoxImage.
 
 **C#**
 ```c#
-List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
+List<ComboBoxItemTextImage> comboBoxItemsTextImage = new List<ComboBoxItemTextImage>()
 {
-    new ComboBoxItemText() { ItemText = "8" },
-    new ComboBoxItemText() { ItemText = "10" },
-    new ComboBoxItemText() { ItemText = "12" },
-    new ComboBoxItemText() { ItemText = "16" }
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B1",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B1.png", UriKind.Absolute)),
+           IsVisibleImageCollapsed = true },
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B2",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B2.png", UriKind.Absolute)),
+           IsVisibleImageCollapsed = true },
+    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B3",
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B3.png", UriKind.Absolute)),
+           IsVisibleImageCollapsed = true }
 };
 LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
 {
     Label = "Diameter:",
-    ItemsText = comboBoxItemTexts,
+    ItemsTextImage = comboBoxItemsTextImage,
     MarginLeft = 10,
     ComboBoxWidth = 52,
     ControlToolTip = new ControlToolTip()
