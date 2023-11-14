@@ -22,9 +22,8 @@ List<ComboBoxItemTextImage> comboBoxItemsTextImage = new List<ComboBoxItemTextIm
 };
 LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
 {
-    Label = "Diameter:",
+    ShowLabel = false,
     ItemsTextImage = comboBoxItemsTextImage,
-    MarginLeft = 10,
     ComboBoxWidth = 220,
 };
 ```
