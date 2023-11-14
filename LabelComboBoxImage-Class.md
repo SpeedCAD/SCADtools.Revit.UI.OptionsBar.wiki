@@ -25,12 +25,7 @@ LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
     Label = "Diameter:",
     ItemsTextImage = comboBoxItemsTextImage,
     MarginLeft = 10,
-    ComboBoxWidth = 52,
-    ControlToolTip = new ControlToolTip()
-    {
-        Title = "Bar Diameter",
-        Content = "Specifies the bar diameter.",
-    }
+    ComboBoxWidth = 220,
 };
 ```
 
