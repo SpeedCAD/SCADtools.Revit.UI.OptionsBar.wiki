@@ -11,13 +11,16 @@ The following example creates a LabelComboBoxImage.
 List<ComboBoxItemTextImage> comboBoxItemsTextImage = new List<ComboBoxItemTextImage>()
 {
     new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B1",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B1.png", UriKind.Absolute)),
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B1.png",
+                                               UriKind.Absolute)),
            IsVisibleImageCollapsed = true },
     new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B2",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B2.png", UriKind.Absolute)),
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B2.png",
+                                               UriKind.Absolute)),
            IsVisibleImageCollapsed = true },
     new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B3",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B3.png", UriKind.Absolute)),
+           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B3.png",
+                                               UriKind.Absolute)),
            IsVisibleImageCollapsed = true }
 };
 LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
