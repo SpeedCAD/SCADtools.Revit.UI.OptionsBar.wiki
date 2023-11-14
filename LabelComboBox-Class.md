@@ -8,10 +8,25 @@ The following example creates a LabelComboBox.
 
 **C#**
 ```c#
+List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
+{
+    new ComboBoxItemText() { ItemText = "8" },
+    new ComboBoxItemText() { ItemText = "10" },
+    new ComboBoxItemText() { ItemText = "12" },
+    new ComboBoxItemText() { ItemText = "16" }
+};
+//Initialize a LabelComboBox to display a list of diameters
 LabelComboBox labelComboBox = new LabelComboBox()
 {
-    Label = "Lock",
-    MarginLeft = 10
+    Label = "Diameter:",
+    ItemsText = comboBoxItemTexts,
+    MarginLeft = 10,
+    ComboBoxWidth = 52,
+    ControlToolTip = new ControlToolTip()
+    {
+        Title = "Bar Diameter",
+        Content = "Specifies the bar diameter.",
+    }
 };
 ```
 
