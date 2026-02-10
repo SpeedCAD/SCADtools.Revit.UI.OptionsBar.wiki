@@ -1,4 +1,4 @@
-Gets or sets the index of the first item in the current selection.
+Gets or sets the index of the selected item.
 
 ### Syntax
 
