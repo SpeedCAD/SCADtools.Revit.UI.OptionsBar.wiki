@@ -1,5 +1,5 @@
 ### Description
-Namespace: **SCADtools.Revit.UI**
+Namespace: **SCADtools.Revit.UI.OptionsBar**
 
 This class represents an item within the [ObLabelComboBox](ObLabelComboBox-class) class and has two properties: ItemTitle and ItemText.
 
