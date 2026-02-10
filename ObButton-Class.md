@@ -12,7 +12,7 @@ ObButton button = new ObButton()
 {
     Label = "...",
     MarginLeft = 6,
-    ControlToolTip = new ControlToolTip()
+    ObExpandedToolTip = new ObExpandedToolTip()
     {
         Title = "Rebar Shape Browser",
         Content = "Launch/Close Rebar Shape Browser."
