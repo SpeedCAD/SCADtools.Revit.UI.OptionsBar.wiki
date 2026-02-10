@@ -1,4 +1,4 @@
-Gets or sets a collection used to generate the content of the [LabelComboBoxImage](LabelComboBoxImage-class).
+Gets or sets a collection used to generate the content of the [ObLabelComboBoxImage](ObLabelComboBoxImage-class).
 
 Collection type is [ComboBoxItemTextImage](ComboBoxItemTextImage-class) class.
 
@@ -6,7 +6,7 @@ Collection type is [ComboBoxItemTextImage](ComboBoxItemTextImage-class) class.
 
 **C#**
 ```c#
-public List<ComboBoxItemTextImage> ItemsTextImage { get; set; }
+public ObservableCollection<ComboBoxItemTextImage> ItemsTextImage { get; set; }
 ```
 
 ### Remarks
