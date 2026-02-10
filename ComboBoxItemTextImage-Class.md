@@ -1,10 +1,10 @@
 ### Description
 Namespace: **SCADtools.Revit.UI.OptionsBar**
 
-This class represents an item within the [LabelComboBoxImage](LabelComboBoxImage-class) class and has two properties: ItemTitle and ItemText.
+This class represents an item within the [ObLabelComboBoxImage](ObLabelComboBoxImage-class) class and has two properties: ItemTitle and ItemText.
 
 ### Example
-The following example creates a list of bar types and assigns it to the ItemText property of the [LabelComboBoxImage](LabelComboBoxImage-class) object.
+The following example creates a list of bar types and assigns it to the ItemText property of the [ObLabelComboBoxImage](ObLabelComboBoxImage-class) object.
 
 **C#**
 ```c#
