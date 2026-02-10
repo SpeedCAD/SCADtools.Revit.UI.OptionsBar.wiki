@@ -8,27 +8,31 @@ The following example creates a list of bar types and assigns it to the ItemText
 
 **C#**
 ```c#
-List<ComboBoxItemTextImage> comboBoxItemsTextImage = new List<ComboBoxItemTextImage>()
+ObLabelComboBoxImage labelComboBoxImage = new ObLabelComboBoxImage()
 {
-    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B1",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B1.png",
-                                               UriKind.Absolute)),
-           IsVisibleImageCollapsed = true },
-    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B2",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B2.png",
-                                               UriKind.Absolute)),
-           IsVisibleImageCollapsed = true },
-    new ComboBoxItemTextImage() { ItemTitle = "Rebar Shape : ", ItemText = "B3",
-           ItemImage = new BitmapImage(new Uri("pack://application:,,,/OptionsBarSample;component/Images/B3.png",
-                                               UriKind.Absolute)),
-           IsVisibleImageCollapsed = true }
+    ItemsTextImage = GetRebarImages(),
+
+    ControlWidth = 220
 };
-LabelComboBoxImage labelComboBoxImage = new LabelComboBoxImage()
+
+private ObservableCollection<ComboBoxItemTextImage> GetRebarImages()
 {
-    ShowLabel = false,
-    ItemsTextImage = comboBoxItemsTextImage,
-    ComboBoxWidth = 220,
-};
+    string title = "Rebar Shape : ";
+    string imageBaseUri = "pack://application:,,,/OptionsBarSample;component/Images/";
+
+    string[] shapes = { "B1", "B2", "B3" };
+
+    return new ObservableCollection<ComboBoxItemTextImage>(
+        shapes.Select(shape => new ComboBoxItemTextImage
+        {
+            ItemTitle = title,
+            ItemText = shape,
+            ItemImage = new BitmapImage(
+                new Uri($"{imageBaseUri}{shape}.png", UriKind.Absolute)),
+            IsVisibleImageCollapsed = true
+        })
+    );
+}
 ```
 
 ### Properties
