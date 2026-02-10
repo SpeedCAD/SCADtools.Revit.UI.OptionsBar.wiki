@@ -32,6 +32,7 @@ ObLabelComboBox labelComboBox = new ObLabelComboBox("Diameter:")
 | Name | Description |
 |:-|:-|
 | [ObLabelComboBox()](ObLabelComboBox-Class) | Initializes a new instance of the ObLabelComboBox class. |
+| [ObLabelComboBox(string label)](ObLabelComboBox-Class) | Initializes a new instance of the ObLabelComboBox class. |
 
 ### Properties
 | Name | Description |
