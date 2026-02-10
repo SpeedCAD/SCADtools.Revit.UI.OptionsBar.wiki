@@ -1,19 +1,20 @@
 ### Description
 Namespace: **SCADtools.Revit.UI**
 
-This class represents an item within the [LabelComboBox](LabelComboBox-class) class and has two properties: ItemTitle and ItemText.
+This class represents an item within the [ObLabelComboBox](ObLabelComboBox-class) class and has two properties: ItemTitle and ItemText.
 
 ### Example
-The following example creates a list of bar types and assigns it to the ItemText property of the [LabelComboBox](LabelComboBox-class) object.
+The following example creates a list of bar types and assigns it to the ItemText property of the [ObLabelComboBox](ObLabelComboBox-class) object.
 
 **C#**
 ```c#
-List<ComboBoxItemText> comboBoxItemTexts = new List<ComboBoxItemText>()
-{
-    new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1a" },
-    new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1b" }
-};
-LabelComboBox labelComboBox = new LabelComboBox()
+ObservableCollection<ComboBoxItemText> comboBoxItemTexts = new ObservableCollection<ComboBoxItemText>(
+    new List<ComboBoxItemText>()
+    {
+        new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1a" },
+        new ComboBoxItemText () { ItemTitle = "Type : ", ItemText = "B1b" }
+    });
+ObLabelComboBox labelComboBox = new ObLabelComboBox()
 {
     ShowLabel = false,
     ItemsText = comboBoxItemTexts
