@@ -6,7 +6,7 @@ Shows itself in the native Revit options bar.
 ```C#
 public void Show(string title,
             double left = 0,
-            Dock dock = Dock.Single
+            DockStyle dockStyle = DockStyle.Single
 )
 ```
 
@@ -20,6 +20,6 @@ Options bar title.
 Type: System.Double<br>
 The separation with some control that is to its left.
 
-**_dock_**<br>
-Type: [SCADtools.Revit.UI Dock](Dock-Enumeration)<br>
+**_dockStyle_**<br>
+Type: [SCADtools.Revit.UI.OptionsBar.DockStyle](Dock-Enumeration)<br>
 The docking style of the custom options bar in relation to the native Revit options bar, specified as either 'Single' or 'Combined'.
