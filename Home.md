@@ -2,7 +2,7 @@
 
 ## Classes
 [OptionsBar](OptionsBar-Class)<br>
-[Button](Button-Class)<br>
+[ObButton](ObButton-Class)<br>
 [LabelCheckBox](LabelCheckBox-Class)<br>
 [LabelComboBox](LabelComboBox-Class)<br>
 [LabelComboBoxImage](LabelComboBoxImage-Class)<br>
