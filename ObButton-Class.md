@@ -1,5 +1,5 @@
 ### Description
-Namespace: **SCADtools.Revit.UI**
+Namespace: **SCADtools.Revit.UI.OptionsBar**
 
 This class is used to add a **Button** to the options bar.
 
@@ -8,7 +8,7 @@ The following example creates a Button.
 
 **C#**
 ```c#
-Button button = new Button()
+ObButton button = new ObButton()
 {
     Label = "...",
     MarginLeft = 6,
