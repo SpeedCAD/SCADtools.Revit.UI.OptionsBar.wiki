@@ -14,7 +14,7 @@ public void Show(string title,
 
 **_title_**<br>
 Type: System.String<br>
-An array of UIElement objects representing the controls to be displayed in the options bar.
+Options bar title.
 
 **_left_**<br>
 Type: System.Double<br>
