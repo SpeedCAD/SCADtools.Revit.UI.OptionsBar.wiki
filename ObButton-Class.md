@@ -29,7 +29,6 @@ ObButton button = new ObButton()
 ### Properties
 | Name | Description |
 |:-|:-|
-| **ButtonControl** | Represents a native [Button](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.button?view=windowsdesktop-7.0) class. |
-| [ControlToolTip](ControlToolTip-Class) | This class implements the standard tooltip. |
+| [ObExpandedToolTip](ControlToolTip-Class) | This class implements the standard tooltip. |
 | [Label](Label-Property) | The user-visible text on the Button. |
 | [MarginLeft](MarginLeft-Property) | Gets or sets the separation of the Control with some control that is to its left. |
