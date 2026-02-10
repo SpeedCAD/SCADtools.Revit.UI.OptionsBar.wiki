@@ -43,4 +43,5 @@ ObLabelComboBox labelComboBox = new ObLabelComboBox("Diameter:")
 | [Label](Label-Property) | The user-visible text on the Label. |
 | [MarginLeft](MarginLeft-Property) | Gets or sets the separation of the Control with some control that is to its left. |
 | [ShowLabel](ShowLabel-Property) | Gets or sets the value indicating whether the label text is visible. |
-| [SelectedIndex](SelectedIndex-Property) | Gets or sets the index of the first item in the current selection. |
+| [SelectedIndex](SelectedIndex-Property) | Gets or sets the index of the selected item. |
+| [SelectedItem](SelectedItem-Property) | Gets or sets the currently selected item. |
