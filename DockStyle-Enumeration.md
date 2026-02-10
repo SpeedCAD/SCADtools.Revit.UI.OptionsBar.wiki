@@ -4,7 +4,7 @@ Describes the docking style of the custom options bar in relation to the native 
 
 **C#**
 ```c#
-public enum Dock
+public enum DockStyle
 ```
 
 ### Members
