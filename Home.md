@@ -3,8 +3,8 @@
 ## Classes
 [OptionsBar](OptionsBar-Class)<br>
 [ObButton](ObButton-Class)<br>
-[LabelCheckBox](LabelCheckBox-Class)<br>
-[LabelComboBox](LabelComboBox-Class)<br>
-[LabelComboBoxImage](LabelComboBoxImage-Class)<br>
-[LabelTextBox](LabelTextBox-Class)<br>
-[Separator](Separator-Class)
+[ObLabelCheckBox](ObLabelCheckBox-Class)<br>
+[ObLabelComboBox](ObLabelComboBox-Class)<br>
+[ObLabelComboBoxImage](ObLabelComboBoxImage-Class)<br>
+[ObLabelTextBox](ObLabelTextBox-Class)<br>
+[ObSeparator](ObSeparator-Class)
