@@ -29,6 +29,6 @@ ObButton button = new ObButton()
 ### Properties
 | Name | Description |
 |:-|:-|
-| [ObExpandedToolTip](ControlToolTip-Class) | This class implements the standard tooltip. |
+| [ObExpandedToolTip](ObExpandedToolTip-Class) | This class implements the standard tooltip. |
 | [Label](Label-Property) | The user-visible text on the Button. |
 | [MarginLeft](MarginLeft-Property) | Gets or sets the separation of the Control with some control that is to its left. |
