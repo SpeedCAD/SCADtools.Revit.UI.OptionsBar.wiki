@@ -4,7 +4,7 @@ Gets or sets the currently selected item.
 
 **C#**
 ```c#
-public int SelectedItem { get; set; }
+public ComboBoxItemText SelectedItem { get; set; }
 ```
 
 ### Remarks
