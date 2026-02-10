@@ -23,8 +23,8 @@ ObButton button = new ObButton()
 ### Constructors
 | Name | Description |
 |:-|:-|
-| [ObButton()](Button-Class) | Initializes a new instance of the Button class. |
-| [ObButton(string label)](Button-Class) | Initializes a new instance of the Button class. |
+| [ObButton()](ObButton-Class) | Initializes a new instance of the Button class. |
+| [ObButton(string label)](ObButton-Class) | Initializes a new instance of the Button class. |
 
 ### Properties
 | Name | Description |
