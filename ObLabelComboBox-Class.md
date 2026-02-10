@@ -19,8 +19,8 @@ ObLabelComboBox labelComboBox = new ObLabelComboBox("Diameter:")
 {
     ItemsText = comboBoxItemsText,
     MarginLeft = 10,
-    ComboBoxWidth = 52,
-    ControlToolTip = new ControlToolTip()
+    ControlWidth = 52,
+    ObExpandedToolTip = new ObExpandedToolTip()
     {
         Title = "Bar Diameter",
         Content = "Specifies the bar diameter.",
