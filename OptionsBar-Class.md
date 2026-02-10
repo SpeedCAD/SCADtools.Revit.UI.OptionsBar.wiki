@@ -1,5 +1,5 @@
 ### Description
-Namespace: **SCADtools.Revit.UI**
+Namespace: **SCADtools.Revit.UI.OptionsBar**
 
 This class represents a options bar that will be displayed in the native Revit options bar.
 
