@@ -1,5 +1,5 @@
 ### Description
-Namespace: **SCADtools.Revit.UI**
+Namespace: **SCADtools.Revit.UI.OptionsBar**
 
 This class is used to add an element that combines a **Label** with a **ComboBox** to the options bar.
 
