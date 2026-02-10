@@ -38,7 +38,7 @@ ObLabelComboBox labelComboBox = new ObLabelComboBox("Diameter:")
 |:-|:-|
 | [ControlWidth](ControlWidth-Property) | Gets or sets the width of the ComboBox. |
 | [ObExpandedToolTip](ObExpandedToolTip-Class) | This class implements the standard tooltip. |
-| [ItemsText](ItemsText-Property) | Gets or sets a collection used to generate the content of the [LabelComboBox](LabelComboBox-class). |
+| [ItemsText](ItemsText-Property) | Gets or sets a collection used to generate the content of the [ObLabelComboBox](ObLabelComboBox-class). |
 | [Label](Label-Property) | The user-visible text on the Label. |
 | [MarginLeft](MarginLeft-Property) | Gets or sets the separation of the Control with some control that is to its left. |
 | [ShowLabel](ShowLabel-Property) | Gets or sets the value indicating whether the label text is visible. |
