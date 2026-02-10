@@ -1,9 +1,9 @@
-Namespace: **SCADtools.Revit.UI**
+Namespace: **SCADtools.Revit.UI.OptionsBar**
 
 This class implements the standard tooltip.
 
 ### Example
-The following example creates a ControlToolTip within a Button.
+The following example creates a ObExpandedToolTip within a Button.
 
 **C#**
 ```c#
@@ -12,7 +12,7 @@ SCADtools.Revit.UI.Button button = new SCADtools.Revit.UI.Button()
 {
     Label = "...",
     MarginLeft = 6,
-    ControlToolTip = new ControlToolTip()
+    ObExpandedToolTip = new ObExpandedToolTip()
     {
         Title = "Rebar Shape Browser",
         Content = "Launch/Close Rebar Shape Browser."
@@ -25,7 +25,7 @@ button.ButtonControl.Click += ButtonControl_Click;
 ### Constructors
 | Name | Description |
 |:-|:-|
-| [ControlToolTip()](ControlToolTip-Class) | Initializes a new instance of the ControlToolTip class. |
+| [ObExpandedToolTip()](ObExpandedToolTip-Class) | Initializes a new instance of the ObExpandedToolTip class. |
 
 ### Properties
 | Name | Description |
